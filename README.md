@@ -1,54 +1,65 @@
 <div align="center">
 
-# Dhileep Kumar G M
+<a href="https://juas.dev" title="Juas.dev — Motion UI & WebGL2 Shader Registry">
+  <img src="https://juas.dev/logo.svg" width="48" height="48" alt="Juas.dev" />
+</a>
 
-**Founder · Creative Frontend Developer · UI/UX Designer · WebGL2 / GLSL Shader Author**  
-Bengaluru, India · CSE Undergraduate · Formerly `@dhiluxui`
+<h1>Dhileep Kumar GM</h1>
+
+<p>
+  <code>@dhileepkumargm</code> &nbsp;·&nbsp; Co-founder of <a href="https://juas.dev" title="Juas.dev — Motion UI & WebGL2 Shader Registry"><strong>Juas.dev</strong></a> &nbsp;·&nbsp; UI/UX Designer & WebGL2 Shader Engineer
+</p>
+
+<p>
+  <sub>
+    <strong>10.4M</strong> views &nbsp;/&nbsp; <strong>30.4K</strong> bookmarks &nbsp;/&nbsp; <strong>103</strong> components on 21st.dev &nbsp;/&nbsp; <strong>218</strong> WebGL2 shader modules
+  </sub>
+</p>
 
 <br />
 
 <table>
   <tr>
-    <td align="center">
-      <a href="https://juas.dev" title="juas.dev — Motion UI & WebGL2 Shader Registry">
-        <img src="https://www.google.com/s2/favicons?domain=juas.dev&sz=64" width="18" height="18" alt="juas.dev logo" /><br />
-        <sub><strong>juas.dev</strong></sub>
+    <td align="center" width="110">
+      <a href="https://juas.dev" title="Juas.dev — Motion UI & WebGL2 Shader Platform">
+        <img src="https://juas.dev/logo.svg" width="18" height="18" alt="Juas.dev" /><br />
+        <sub><strong>Juas.dev</strong></sub>
       </a>
     </td>
-    <td align="center">
-      <a href="https://dhil.dev" title="dhil.dev — Portfolio & Creative Engineering Hub">
-        <img src="https://www.google.com/s2/favicons?domain=dhil.dev&sz=64" width="18" height="18" alt="dhil.dev logo" /><br />
-        <sub><strong>dhil.dev</strong></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://21st.dev/dhileepkumargm" title="21st.dev — Homepage-Featured React & Shader Components">
-        <img src="https://www.google.com/s2/favicons?domain=21st.dev&sz=64" width="18" height="18" alt="21st.dev logo" /><br />
+    <td align="center" width="110">
+      <a href="https://21st.dev/@dhileepkumargm" title="21st.dev/@dhileepkumargm — 103 Components · 10.4M Views · 30.4K Bookmarks">
+        <img src="https://www.google.com/s2/favicons?domain=21st.dev&sz=64" width="18" height="18" alt="21st.dev" /><br />
         <sub><strong>21st.dev</strong></sub>
       </a>
     </td>
-    <td align="center">
-      <a href="https://contra.com/dhileepkumargm" title="Contra — UI/UX & Frontend Design Portfolio">
-        <img src="https://www.google.com/s2/favicons?domain=contra.com&sz=64" width="18" height="18" alt="Contra logo" /><br />
+    <td align="center" width="110">
+      <a href="https://contra.com/dhileepkumargm/work" title="Contra — Freelance & Contract UI/UX Engineering">
+        <img src="https://www.google.com/s2/favicons?domain=contra.com&sz=64" width="18" height="18" alt="Contra" /><br />
         <sub><strong>Contra</strong></sub>
       </a>
     </td>
-    <td align="center">
-      <a href="https://x.com/dhileepkumargm" title="X (@dhileepkumargm) — Daily Shaders & Build in Public">
-        <img src="https://cdn.simpleicons.org/x/ffffff" width="18" height="18" alt="X logo" /><br />
+    <td align="center" width="90">
+      <a href="https://x.com/dhileepkumargm" title="X (@dhileepkumargm) — Daily Shaders & UI Craft">
+        <img src="https://cdn.simpleicons.org/x/f4f4f5" width="16" height="16" alt="X" /><br />
         <sub><strong>X</strong></sub>
       </a>
     </td>
-    <td align="center">
-      <a href="https://instagram.com/dhileepkumargm" title="Instagram (@dhileepkumargm) — Motion & UI Reels">
-        <img src="https://cdn.simpleicons.org/instagram/ffffff" width="18" height="18" alt="Instagram logo" /><br />
+    <td align="center" width="95">
+      <a href="https://instagram.com/dhileepkumargm" title="Instagram (@dhileepkumargm) — UI/UX & Motion Reels">
+        <img src="https://cdn.simpleicons.org/instagram/f4f4f5" width="16" height="16" alt="Instagram" /><br />
         <sub><strong>Instagram</strong></sub>
       </a>
     </td>
-    <td align="center">
-      <a href="https://youtube.com/@dhileepkumargm" title="YouTube (@dhileepkumargm) — Design & AI Showcases">
-        <img src="https://cdn.simpleicons.org/youtube/ffffff" width="18" height="18" alt="YouTube logo" /><br />
+    <td align="center" width="95">
+      <a href="https://youtube.com/@dhileepkumargm" title="YouTube (@dhileepkumargm) — Design & Motion Showcases">
+        <img src="https://cdn.simpleicons.org/youtube/f4f4f5" width="16" height="16" alt="YouTube" /><br />
         <sub><strong>YouTube</strong></sub>
+      </a>
+    </td>
+    <td align="center" width="90">
+      <a href="mailto:dhileepkumargm@gmail.com" title="Email dhileepkumargm@gmail.com">
+        <img src="https://cdn.simpleicons.org/gmail/f4f4f5" width="16" height="16" alt="Email" /><br />
+        <sub><strong>Email</strong></sub>
       </a>
     </td>
   </tr>
@@ -58,107 +69,83 @@ Bengaluru, India · CSE Undergraduate · Formerly `@dhiluxui`
 
 <br />
 
-I design and engineer hyper-minimalist developer interfaces, procedural 60 FPS WebGL2 shaders, Framer systems, and agent-native MCP/CLI tooling. Obsessed with pure dark-mode palettes (`#000000` / `#09090b`), architectural CropMark framing primitives, optical glass physics, and custom-built craft—zero reskinned templates, zero generic slop.
-
 ---
 
-### Live Link & OG Poster Showcase
+### Selected Visuals · Live Previews
+
+<div align="center">
+  <a href="https://21st.dev/community/components/dhileepkumargm/cobalt-solar-silk/default" title="Open Cobalt Solar Silk — Live Interactive WebGL2 Preview on 21st.dev">
+    <img src="https://cdn.21st.dev/dhileepkumargm/cobalt-solar-silk/default/preview.1797154090727-96e99c0f-d29d-4491-b4f2-17ade3e2ae6a.webp" width="100%" alt="Cobalt Solar Silk — Featured WebGL2 Shader" />
+  </a>
+  <sub>
+    <strong>Cobalt Solar Silk</strong> · Featured from the <a href="https://21st.dev/@dhileepkumargm/library/juas-dev" title="Browse all 103 Juas.dev components on 21st.dev">Juas.dev Library (103 components)</a>
+  </sub>
+</div>
+
+<br />
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://juas.dev" title="Open juas.dev — Motion UI Registry & WebGL2 Shaders">
-        <img src="https://api.microlink.io/?url=https://juas.dev&meta=false&embed=image.url" width="100%" alt="juas.dev OG Poster" />
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://21st.dev/@dhileepkumargm/library/juas-dev" title="Pewter Obsidian Grid — View on 21st.dev">
+        <img src="https://cdn.21st.dev/dhileepkumargm/pewter-obsidian-grid/default/preview.1797145199295-d5045f87-8940-4ffb-ab44-9e0acbe89c63.png" width="100%" alt="Pewter Obsidian Grid" />
       </a>
-      <br />
-      <a href="https://juas.dev" title="juas.dev">
-        <img src="https://www.google.com/s2/favicons?domain=juas.dev&sz=32" width="14" height="14" align="absmiddle" /> <strong>juas.dev</strong>
-      </a> — Motion UI & Shader Registry
+      <sub><strong>Pewter Obsidian Grid</strong></sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://dhil.dev" title="Open dhil.dev — Personal Portfolio">
-        <img src="https://api.microlink.io/?url=https://dhil.dev&meta=false&embed=image.url" width="100%" alt="dhil.dev OG Poster" />
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://21st.dev/@dhileepkumargm/library/juas-dev" title="Bismuth Hopper Crystal — View on 21st.dev">
+        <img src="https://cdn.21st.dev/user_2xffZsPH7trHq0L2RAacpvdoyXT/bismuth-hopper-crystal/default/preview.1797469112916.webp" width="100%" alt="Bismuth Hopper Crystal" />
       </a>
-      <br />
-      <a href="https://dhil.dev" title="dhil.dev">
-        <img src="https://www.google.com/s2/favicons?domain=dhil.dev&sz=32" width="14" height="14" align="absmiddle" /> <strong>dhil.dev</strong>
-      </a> — Creative Dev & UI/UX Ecosystem
+      <sub><strong>Bismuth Hopper Crystal</strong></sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://21st.dev/dhileepkumargm" title="Open 21st.dev/dhileepkumargm — Featured React & GLSL Components">
-        <img src="https://api.microlink.io/?url=https://21st.dev/dhileepkumargm&meta=false&embed=image.url" width="100%" alt="21st.dev OG Poster" />
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://juas.dev" title="Juas.dev — Official OG Poster & Marketplace">
+        <img src="https://api.microlink.io/?url=https://juas.dev&meta=false&embed=image.url" width="100%" alt="Juas.dev OG Poster" />
       </a>
-      <br />
-      <a href="https://21st.dev/dhileepkumargm" title="21st.dev Profile">
-        <img src="https://www.google.com/s2/favicons?domain=21st.dev&sz=32" width="14" height="14" align="absmiddle" /> <strong>21st.dev/dhileepkumargm</strong>
-      </a> — Homepage-Featured Components
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://seonix.framer.website" title="Open Seonix — Framer SaaS Template">
-        <img src="https://api.microlink.io/?url=https://seonix.framer.website&meta=false&embed=image.url" width="100%" alt="Seonix Framer OG Poster" />
-      </a>
-      <br />
-      <a href="https://seonix.framer.website" title="Seonix Framer Template">
-        <img src="https://cdn.simpleicons.org/framer/ffffff" width="13" height="13" align="absmiddle" /> <strong>Seonix</strong>
-      </a> ·
-      <a href="https://monitas.framer.website" title="Monitas Framer Jewelry Storefront"><strong>Monitas</strong></a> — Framer Builds
+      <sub><strong>Juas.dev · Platform OG</strong></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### Featured Projects
+### Systems & Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://www.google.com/s2/favicons?domain=juas.dev&sz=32" width="15" height="15" align="absmiddle" />
-      <strong><a href="https://juas.dev" title="juas.dev — React, Framer Motion & WebGL2 Component Marketplace">juas.dev — Motion UI & Shader Registry</a></strong><br />
-      Commercial React, Framer Motion, and WebGL2 component marketplace with live Sandpack playgrounds, <code>shadcn</code>-compatible registries, dynamic OG generation, Cloudflare Workers, Supabase, and Polar.sh metered billing.
+      <img src="https://juas.dev/logo.svg" width="15" height="15" align="absmiddle" alt="Juas.dev" />&nbsp;
+      <strong><a href="https://juas.dev" title="Juas.dev — Motion UI & WebGL2 Shader Registry">Juas.dev</a> &amp; <a href="https://dhil.dev" title="dhil.dev — Studio & Experiments">dhil.dev</a></strong><br />
+      React, Framer Motion, and WebGL2 component marketplace with live Sandpack sandboxes, <code>shadcn</code>-compatible registries, dynamic OG generation, Cloudflare Workers, Supabase, and Polar.sh billing.
     </td>
     <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/webgl/0098ff" width="16" height="16" align="absmiddle" />
-      <strong>Juas Shader Collection (<code>v1.0.1</code>)</strong><br />
-      Procedural WebGL 2 / GLSL ES 3.00 library (<strong>218 modules · 436 TypeScript files</strong>) with zero-context-rebuild React wrappers—<em>Crimson Aura Engine</em>, <em>Volumetric Raymarched Gyroids</em>, <em>Prism Acid Slit-Scan</em>, <em>Prism Damascus</em>, <em>Aquatic Lens</em>, <em>Silk</em> & <em>Crest</em>.
+      <img src="https://cdn.simpleicons.org/webgl/0098ff" width="15" height="15" align="absmiddle" alt="WebGL2" />&nbsp;
+      <strong>Juas Shader Engine (<code>v1.0.1</code>)</strong><br />
+      <strong>218</strong> procedural WebGL2 / GLSL ES 3.00 modules (436 TypeScript files) engineered for 60 FPS zero-context-rebuild React wrappers — <em>Silk</em>, <em>Crest</em>, <em>Prism Damascus</em>, <em>Kelvin-Helmholtz Fluid Shear</em>, <em>Chladni Resonance</em>, and <em>Fluted Cathedral Glass</em>.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/anthropic/ffffff" width="15" height="15" align="absmiddle" />
-      <strong>MCP Infrastructure (<code>juas-mcp</code> · Canvas MCP · Framer Bridge)</strong><br />
-      Custom Model Context Protocol servers and CLI/HTTP bridges connecting component registries, Framer, VS Code, Cursor, Claude Desktop, and Cloudflare directly to AI coding agents.
+      <img src="https://cdn.simpleicons.org/modelcontextprotocol/f4f4f5" width="15" height="15" align="absmiddle" alt="MCP" />&nbsp;
+      <strong>MCP Infrastructure (<code>juas-mcp</code> · WebMCP)</strong><br />
+      Model Context Protocol servers (CLI &amp; HTTP bridges) wiring the Juas registry, AI UI canvases, and Framer workflows into Cursor, Claude Desktop, and Cloudflare.
     </td>
     <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/npm/ffffff" width="16" height="16" align="absmiddle" />
+      <img src="https://cdn.simpleicons.org/npm/f4f4f5" width="15" height="15" align="absmiddle" alt="CLI" />&nbsp;
       <strong>Juas Registry CLI (<code>npx juas</code> / <code>npx juas-ui</code>)</strong><br />
-      Command-line installer pulling UI components and procedural WebGL2 shader engines directly into developer repositories with automated dependency resolution.
+      NPX installer that pulls UI components and procedural GLSL shader modules directly into React and Next.js repos with automated dependency resolution.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/threedotjs/ffffff" width="15" height="15" align="absmiddle" />
-      <strong>Medio Reely (Motion Reely)</strong><br />
-      Visual and motion effects studio featuring 400+ image and shader effects integrated directly into the <code>juas.dev</code> ecosystem.
+      <img src="https://cdn.simpleicons.org/threedotjs/f4f4f5" width="15" height="15" align="absmiddle" alt="WebGL Inspector" />&nbsp;
+      <strong>Medio Reely &amp; WebGL / DOM Inspector</strong><br />
+      400+ image and motion shader effects studio integrated into Juas, alongside a Spector.js-style WebGL/DOM blueprint inspector and a Sandpack + Monaco visual editor.
     </td>
     <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/codesandbox/ffffff" width="15" height="15" align="absmiddle" />
-      <strong>Browser Design-to-Code Editor & WebGL/DOM Inspector</strong><br />
-      Visual layout-to-code workspace built around Sandpack & Monaco, alongside a Spector.js-inspired WebGL frame and DOM debugging inspector.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://www.google.com/s2/favicons?domain=21st.dev&sz=32" width="15" height="15" align="absmiddle" />
-      <strong><a href="https://21st.dev/dhileepkumargm" title="21st.dev Featured Components">21st.dev</a> · HorizonX · OpenShaders</strong><br />
-      Homepage-featured components (<em>Neon Crystal City I</em>, <em>Lissajous Nebula Shader</em>, <em>Kinetic Modal</em>, <em>AuroraCard</em>, <em>CyberneticBentoGrid</em>, <em>LiquidCrystalBackground</em>) plus HorizonX Shader & Motion Reel collections.
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://cdn.simpleicons.org/framer/ffffff" width="14" height="14" align="absmiddle" />
-      <strong>Framer, AI & Esports Builds</strong><br />
-      <a href="https://seonix.framer.website" title="Seonix Framer SaaS Template">Seonix</a> & <a href="https://monitas.framer.website" title="Monitas Framer Storefront">Monitas</a> · Framer 3.0 Hackathon 3D/GLSL text shaders · Telegram Nodes Design Contest · AI Meme Video Prompt Remixer · AI Interview Coach · Magadh Striker Esports portal · 3D 2048 Cube.
+      <img src="https://cdn.simpleicons.org/framer/f4f4f5" width="14" height="14" align="absmiddle" alt="Framer" />&nbsp;
+      <strong>Framer, HorizonX &amp; Product Builds</strong><br />
+      <a href="https://seonix.framer.website" title="Seonix — Framer SaaS Template">Seonix</a> &amp; <a href="https://monitas.framer.website" title="Monitas — Framer Storefront">Monitas</a> · HorizonX Contributor · OpenShaders · Framer 3.0 Hackathon GLSL text shaders · Telegram Nodes Design Contest · Magadh Striker Esports Next.js portal.
     </td>
   </tr>
 </table>
@@ -168,7 +155,7 @@ I design and engineer hyper-minimalist developer interfaces, procedural 60 FPS W
 ### Contribution Overview
 
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhileepkumargm&theme=github_dark&bg_color=09090b&border_color=1f1f23&title_color=ffffff&text_color=a1a1aa&icon_color=0098ff&chart_color=0098ff" alt="Dhileep Kumar GM Contribution Overview" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dhileepkumargm&theme=github_dark&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&icon_color=0098ff&chart_color=0098ff" alt="Contribution Overview" />
 </div>
 
 ---
@@ -176,8 +163,8 @@ I design and engineer hyper-minimalist developer interfaces, procedural 60 FPS W
 ### GitHub Analytics
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=dhileepkumargm&show_icons=true&include_all_commits=true&count_private=true&bg_color=09090b&border_color=1f1f23&title_color=ffffff&text_color=a1a1aa&icon_color=0098ff&ring_color=0098ff&border_radius=10" alt="GitHub Stats" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhileepkumargm&layout=compact&langs_count=8&bg_color=09090b&border_color=1f1f23&title_color=ffffff&text_color=a1a1aa&border_radius=10" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dhileepkumargm&show_icons=true&include_all_commits=true&count_private=true&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&icon_color=0098ff&ring_color=0098ff&border_radius=8" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhileepkumargm&layout=compact&langs_count=8&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&border_radius=8" alt="Top Languages" />
 </div>
 
 ---
@@ -185,8 +172,8 @@ I design and engineer hyper-minimalist developer interfaces, procedural 60 FPS W
 ### Contribution Streak & Coding Rhythm
 
 <div align="center">
-  <img height="175" src="https://streak-stats.demolab.com/?user=dhileepkumargm&background=09090b&border=1f1f23&stroke=1f1f23&ring=0098ff&fire=0098ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=0098ff&sideLabels=a1a1aa&dates=71717a&border_radius=10" alt="GitHub Contribution Streak" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhileepkumargm&theme=github_dark&timeZone=Asia/Kolkata&bg_color=09090b&border_color=1f1f23&title_color=ffffff&text_color=a1a1aa&icon_color=0098ff&chart_color=0098ff" alt="Productive Time (IST)" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=dhileepkumargm&background=050507&border=18181b&stroke=18181b&ring=0098ff&fire=0098ff&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=0098ff&sideLabels=878787&dates=878787&border_radius=8" alt="Contribution Streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dhileepkumargm&theme=github_dark&timeZone=Asia/Kolkata&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&icon_color=0098ff&chart_color=0098ff" alt="Productive Time (IST)" />
 </div>
 
 ---
@@ -194,45 +181,50 @@ I design and engineer hyper-minimalist developer interfaces, procedural 60 FPS W
 ### Contribution Activity
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dhileepkumargm&bg_color=09090b&border_color=1f1f23&color=a1a1aa&title_color=ffffff&line=0098ff&point=ffffff&area=true&area_color=0098ff&radius=10&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dhileepkumargm&bg_color=050507&border_color=18181b&color=878787&title_color=f4f4f5&line=0098ff&point=f4f4f5&area=true&area_color=0098ff&radius=8&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 </div>
 
 ---
 
-### Technical Stack
+### Stack
 
 <div align="center">
-  <img src="https://cdn.simpleicons.org/react/61DAFB" height="26" title="React 19" alt="React" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nextdotjs/ffffff" height="26" title="Next.js 15" alt="Next.js" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="26" title="TypeScript" alt="TypeScript" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="26" title="Tailwind CSS" alt="Tailwind CSS" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/threedotjs/ffffff" height="26" title="Three.js" alt="Three.js" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/webgl/990000" height="26" title="WebGL 2 / GLSL ES 3.00" alt="WebGL 2" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/framer/0055FF" height="26" title="Framer & Framer Motion" alt="Framer" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/greensock/88CE02" height="26" title="GSAP" alt="GSAP" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" height="26" title="Figma" alt="Figma" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="26" title="Supabase" alt="Supabase" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="26" title="Cloudflare Workers & DNS" alt="Cloudflare" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/vercel/ffffff" height="26" title="Vercel" alt="Vercel" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="26" title="Node.js" alt="Node.js" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="26" title="Python" alt="Python" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="26" title="C / C++" alt="C++" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="26" title="Gemini API" alt="Gemini" />
+  <img src="https://cdn.simpleicons.org/react/f4f4f5" height="20" title="React 19" alt="React" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/f4f4f5" height="20" title="Next.js 15" alt="Next.js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/f4f4f5" height="20" title="TypeScript" alt="TypeScript" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/f4f4f5" height="20" title="Tailwind CSS" alt="Tailwind CSS" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/webgl/0098ff" height="20" title="WebGL 2 / GLSL ES 3.00" alt="WebGL 2" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/threedotjs/f4f4f5" height="20" title="Three.js" alt="Three.js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/framer/f4f4f5" height="20" title="Framer & Framer Motion" alt="Framer" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/greensock/f4f4f5" height="20" title="GSAP" alt="GSAP" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/figma/f4f4f5" height="20" title="Figma" alt="Figma" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/0098ff" height="20" title="Model Context Protocol (MCP)" alt="MCP" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/supabase/f4f4f5" height="20" title="Supabase" alt="Supabase" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cloudflare/f4f4f5" height="20" title="Cloudflare Workers & DNS" alt="Cloudflare" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vercel/f4f4f5" height="20" title="Vercel" alt="Vercel" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/f4f4f5" height="20" title="Node.js" alt="Node.js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/f4f4f5" height="20" title="C / C++" alt="C++" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/f4f4f5" height="20" title="Gemini API" alt="Gemini" />
 </div>
 
 <br />
 
-| Domain | Technologies |
+| Layer | Tools |
 | :--- | :--- |
-| **Frontend & UI** | React 19, Next.js 15, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Accessible Design Systems |
-| **Shaders, 3D & Motion** | WebGL 2, GLSL (ES 3.00), Three.js, Cannon.js, Framer Motion (`motion/react`), GSAP, SVG Filters, Spline |
-| **MCP, CLI & Tooling** | Model Context Protocol (MCP / WebMCP), npm/npx CLIs, `shadcn` Registry, Sandpack, Monaco Editor, Mitosis |
-| **Design & Prototyping** | Figma, Framer, Paper Design, Optical Glass & CropMark Systems, Kinetic Typography |
-| **Backend, AI & Infra** | Node.js, Python, Supabase, Cloudflare Workers & DNS, Polar.sh, Vercel, Render, Gemini API, Transformers.js |
-| **Core CS** | C, C++, Data Structures & Algorithms, Operating Systems, Digital Logic |
+| **Frontend & UI** | `React 19` · `Next.js 15` · `TypeScript` · `Tailwind CSS` · `Framer Motion` · `GSAP` · `Figma` · `Framer` |
+| **Shaders & 3D** | `WebGL 2` · `GLSL (ES 3.00)` · `Three.js` · `Cannon.js` · `SVG Filters` · `Spline` |
+| **MCP, CLI & DevTools** | `Model Context Protocol` · `WebMCP` · `npm / npx CLIs` · `shadcn Registry` · `Sandpack` · `Monaco` · `Mitosis` |
+| **Backend & Core CS** | `Supabase` · `Cloudflare Workers` · `Polar.sh` · `Vercel` · `Node.js` · `Python` · `C` · `C++` |
 
 ---
 
-### Beyond Code
-
-AI visual & commercial direction (Veo, Flow, Kling, Firefly) · Google Labs Mixboard Trusted Tester · Independent phonk & dark-pop sound production · Building in public daily under **Dhiluxui Studio** / **Sipiira.studio**
+<div align="center">
+  <sub>
+    Available for freelance &amp; contract work ·
+    <a href="https://contra.com/dhileepkumargm/work" title="Hire Dhileep Kumar GM on Contra"><strong>Work with me</strong></a> &nbsp;·&nbsp;
+    <a href="https://juas.dev" title="Explore Juas.dev"><strong>Juas.dev</strong></a> &nbsp;·&nbsp;
+    <a href="mailto:dhileepkumargm@gmail.com" title="Email dhileepkumargm@gmail.com"><strong>dhileepkumargm@gmail.com</strong></a>
+  </sub>
+  <br />
+  <sub>Bengaluru, India · Formerly <code>@dhiluxui</code></sub>
+</div>
