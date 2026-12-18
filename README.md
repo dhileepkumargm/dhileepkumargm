@@ -7,12 +7,12 @@
 <h1>Dhileep Kumar GM</h1>
 
 <p>
-  <code>@dhileepkumargm</code> &nbsp;·&nbsp; Co-founder of <a href="https://juas.dev" title="Juas.dev — Motion UI & Visual Shader Platform"><strong>Juas.dev</strong></a> &nbsp;·&nbsp; Creative UI/UX Designer &amp; Vibe Coder
+  <code>@dhileepkumargm</code> &nbsp;·&nbsp; Co-founder of <a href="https://juas.dev" title="Juas.dev — Motion UI & Visual Shader Platform"><strong>Juas.dev</strong></a> &nbsp;·&nbsp; AI Engineer &amp; Creative UI/UX Designer
 </p>
 
 <p>
   <sub>
-    Designing dark-mode interfaces, visual shader systems, Framer websites &amp; AI-built digital products — zero coding background, pure creative direction and craft.
+    Building dark-mode interfaces, visual shader systems, Framer websites &amp; AI-powered products — combining creative direction, AI engineering workflows, and basic coding fundamentals.
   </sub>
 </p>
 
@@ -133,8 +133,8 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://cdn.simpleicons.org/modelcontextprotocol/0098ff" width="15" height="15" align="absmiddle" alt="MCP" />&nbsp;
-      <strong>MCP &amp; Registry CLI (<code>juas-mcp</code> · <code>npx juas</code>)</strong><br />
-      Vibe-coded agent-native MCP servers, Framer bridges, and an instant <code>npx juas</code> / <code>npx juas-ui</code> CLI that bring the Juas library directly into Cursor, Claude, and modern web projects.
+      <strong>AI Agent Tooling (<code>juas-mcp</code> · <code>npx juas</code>)</strong><br />
+      Engineered agent-native MCP servers, Framer bridges, and an instant <code>npx juas</code> / <code>npx juas-ui</code> CLI that connect the Juas library directly into Cursor, Claude, and modern AI workflows.
     </td>
     <td width="50%" valign="top">
       <img src="https://www.google.com/s2/favicons?domain=horizonx.so&sz=64" width="15" height="15" align="absmiddle" alt="HorizonX" />&nbsp;
@@ -169,8 +169,8 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dhileepkumargm&show_icons=true&include_all_commits=true&count_private=true&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&icon_color=0098ff&ring_color=0098ff&border_radius=8" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhileepkumargm&layout=compact&langs_count=8&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&border_radius=8" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dhileepkumargm&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&icon_color=0098ff&border_radius=8" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhileepkumargm&layout=compact&langs_count=8&hide=c,c%2B%2B&bg_color=050507&border_color=18181b&title_color=f4f4f5&text_color=878787&border_radius=8" alt="Top Languages" />
 </div>
 
 ---
@@ -192,16 +192,16 @@
 
 ---
 
-### Creative Craft & Workflow
+### AI Engineering & Creative Craft
 
 <div align="center">
+  <img src="https://cdn.simpleicons.org/googlegemini/0098ff" height="20" title="Google AI Studio & Gemini — AI Engineering" alt="Gemini" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/0098ff" height="20" title="MCP Servers & Agent Workflows" alt="MCP" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cursor/f4f4f5" height="20" title="Cursor — AI-First Shipping" alt="Cursor" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/f4f4f5" height="20" title="Claude — AI Engineering Workflow" alt="Claude" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/figma/f4f4f5" height="20" title="Figma — UI/UX & Design Systems" alt="Figma" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/framer/f4f4f5" height="20" title="Framer — Interactive Sites & Templates" alt="Framer" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/webgl/0098ff" height="20" title="Visual Shaders & Procedural Motion" alt="Shaders" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/0098ff" height="20" title="Google AI Studio & Gemini — Vibe Coding" alt="Gemini" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cursor/f4f4f5" height="20" title="Cursor — AI-Assisted Shipping" alt="Cursor" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/f4f4f5" height="20" title="Claude — AI Workflow" alt="Claude" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol/0098ff" height="20" title="MCP Workflows" alt="MCP" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/vercel/f4f4f5" height="20" title="Vercel — Live Shipments" alt="Vercel" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cloudflare/f4f4f5" height="20" title="Cloudflare — Domains & Edge" alt="Cloudflare" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/supabase/f4f4f5" height="20" title="Supabase — App Backend" alt="Supabase" />
@@ -211,16 +211,16 @@
 
 | Focus | What I Do |
 | :--- | :--- |
+| **AI Engineering & Agent Workflows** | Designing AI-native products, custom MCP servers, CLIs, and automated visual pipelines with Gemini, Google AI Studio, Cursor, and Claude — backed by basic coding fundamentals |
 | **UI/UX & Visual Systems** | Dark-mode Obsidian Void interfaces (`#050507` / `#0098ff`), optical glass refraction, bento layouts, kinetic typography, Figma &amp; Framer |
 | **Shaders & Motion Art** | Art-directing and shipping 60 FPS procedural backgrounds, fluid &amp; optical shaders, and motion reels for Juas.dev, 21st.dev &amp; HorizonX |
-| **Vibe Coding & AI Workflows** | Turning concepts into live web apps, registries, MCP tools, and CLIs using Gemini, Google AI Studio, Cursor, and Claude — zero traditional coding |
 | **AI Media & Brand Direction** | Visual identity, launch hero visuals, AI commercial direction (Veo, Flow, Kling, Firefly), and Google Labs Mixboard Trusted Tester |
 
 ---
 
 <div align="center">
   <sub>
-    Available for freelance &amp; contract creative work ·
+    Available for freelance &amp; contract work ·
     <a href="https://contra.com/dhileepkumargm/work" title="Hire Dhileep Kumar GM on Contra"><strong>Work with me</strong></a> &nbsp;·&nbsp;
     <a href="https://juas.dev" title="Explore Juas.dev"><strong>Juas.dev</strong></a> &nbsp;·&nbsp;
     <a href="https://horizonx.so/creators/dhileepkumar1" title="HorizonX Creator Profile (dhileepkumargm coming soon)"><strong>HorizonX</strong></a> &nbsp;·&nbsp;
